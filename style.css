@@ -1,0 +1,27 @@
+h1 {
+    background-color: aliceblue;
+    font-size: 3rem; /* Reduced for better layout */
+    color: bisque;
+    padding: 10px;
+    text-align: center; /* Centers the heading */
+}
+
+#para {
+    color: aqua;
+    background-color: bisque;
+    font-size: 2rem;
+    padding: 10px;
+    border-radius: 8px; /* Adds rounded corners */
+}
+
+.paraClass {
+    background-color: blueviolet;
+    color: white; /* Improved readability */
+    padding: 15px;
+    border-radius: 8px;
+    font-size: 1.5rem;
+    line-height: 1.6;
+}
+p,article{
+    width: 500px;
+}
